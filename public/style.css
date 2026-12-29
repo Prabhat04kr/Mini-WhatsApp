@@ -1,0 +1,19 @@
+body{
+    margin-left: 20px;
+}
+.chat{
+    background-color: aqua;
+    border-radius: 20px;
+    padding: 20px;
+    display: inline-block;
+}
+.message{
+    background-color: dodgerblue;
+    color: white;
+    padding: 1px 3px;
+    border-radius: 20px;
+}
+#edit{
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
